@@ -7,6 +7,13 @@
 * diff ISO/IEC14882:2014 n4140
   * http://stackoverflow.com/questions/29115656/which-draft-is-closest-to-the-c14-standard
 
+## C++11
+
+* http://www.open-std.org/jtc1/sc22/wg21/docs/standards
+  * http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2011/n3242.pdf
+* diff ISO/IEC14882:2011 n3242
+  * http://stackoverflow.com/questions/7238958/iso-c-standard-draft
+
 ## C11
 
 * http://www.iso-9899.info/wiki/The_Standard
