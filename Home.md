@@ -13,6 +13,7 @@
   * http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2011/n3242.pdf
 * diff ISO/IEC14882:2011 n3242
   * http://stackoverflow.com/questions/7238958/iso-c-standard-draft
+    * "So you have your choice of free drafts; the last one before the official standard (N3242), and the first one after it (N3337). All appear to use the same paragraph numbering."
 
 ## C11
 
