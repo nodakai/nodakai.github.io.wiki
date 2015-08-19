@@ -15,10 +15,14 @@
   * http://stackoverflow.com/questions/7238958/iso-c-standard-draft
     * "So you have your choice of free drafts; the last one before the official standard (N3242), and the first one after it (N3337). All appear to use the same paragraph numbering."
 
+## C++03
+
+* Google for "ISO 14882:2003"
+
 ## C11
 
 * http://www.iso-9899.info/wiki/The_Standard
-* Google n1570.pdf
+* Google for n1570.pdf
 * diff ISO/IEC9899:2011 n1570
   * http://stackoverflow.com/questions/8631228/latest-changes-in-c11
 
