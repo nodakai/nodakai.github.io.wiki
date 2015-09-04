@@ -29,3 +29,10 @@
 ## POSIX
 
 * http://pubs.opengroup.org/onlinepubs/9699919799/
+
+## Binutils & GDB
+
+* https://github.com/bminor/binutils-gdb
+  * https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git
+
+for i in bfd/doc/bfd.info binutils/doc/binutils.info ld/ld.info; do mkdir -p ${i%/*} && touch $i; done
