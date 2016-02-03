@@ -36,3 +36,7 @@
   * https://sourceware.org/git/gitweb.cgi?p=binutils-gdb.git
 
 for i in bfd/doc/bfd.info binutils/doc/binutils.info ld/ld.info; do mkdir -p ${i%/*} && touch $i; done
+
+## HTTP
+
+https://httpbin.org/
