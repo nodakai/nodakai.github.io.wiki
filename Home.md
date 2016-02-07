@@ -49,3 +49,7 @@ sed -i.bak -e s/git:/https:/ .gitmodule
 ./autogen.sh --prefix=$HOME/local/mono  
 make get-monolite-latest  
 make -j20
+
+### Static linking
+
+PKG_CONFIG_PATH=$HOME/local/mono/lib/pkgconfig ~/local/mono/bin/mkbundle -o Test01 Test01.exe --deps --static
