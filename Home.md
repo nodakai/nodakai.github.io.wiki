@@ -40,3 +40,12 @@ for i in bfd/doc/bfd.info binutils/doc/binutils.info ld/ld.info; do mkdir -p ${i
 ## HTTP
 
 https://httpbin.org/
+
+## Mono
+
+git clone https://github.com/mono/mono.git  
+
+sed -i.bak -e s/git:/https:/ .gitmodule
+./autogen.sh --prefix=$HOME/local/mono  
+make get-monolite-latest  
+make -j20
