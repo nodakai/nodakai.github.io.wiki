@@ -53,3 +53,18 @@ make -j20
 ### Static linking
 
 PKG_CONFIG_PATH=$HOME/local/mono/lib/pkgconfig ~/local/mono/bin/mkbundle -o Test01 Test01.exe --deps --static
+
+## Boost
+
+* http://www.boost.org/doc/libs/
+
+git clone https://github.com/boostorg/boost
+cd boost
+git submodule update --init --recursive
+./bootstrap.sh
+./bjam cxxflags='-std=c++14' linkflags='-fuse-ld=gold' toolset=gcc --prefix=$HOME/local/boost-gcc4 address-model=64 variant=debug,release --layout=tagged -j 16 install
+
+Optionally modify project-config.jam
+
+using gcc ; => using gcc : 6.1 : g++61 ; using gcc 5.2 : g++52 ; ...
+./bjam toolset=gcc-6.1 toolset=gcc-5.2 ...
