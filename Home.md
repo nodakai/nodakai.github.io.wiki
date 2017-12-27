@@ -1,5 +1,15 @@
 # Kai's wiki on Github
 
+## C++20
+
+* [Wikipedia](https://en.wikipedia.org/wiki/C%2B%2B20)
+
+## C++17
+
+* http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2017/n4659.pdf
+* Changes between C++14 and C++17 DIS
+  * https://isocpp.org/files/papers/p0636r0.html
+
 ## C++14
 
 * Grab n4140.pdf here
