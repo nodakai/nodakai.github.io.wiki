@@ -36,7 +36,7 @@
 * diff ISO/IEC9899:2011 n1570
   * http://stackoverflow.com/questions/8631228/latest-changes-in-c11
 
-## POSIX
+## POSIX.1-2017
 
 * http://pubs.opengroup.org/onlinepubs/9699919799/
 
